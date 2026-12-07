@@ -1,0 +1,28 @@
+# Local files and editor metadata
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# ORCA work directories and generated scratch files
+work/
+*.out
+*.gbw
+*.hess
+*.engrad
+*.densities
+*.densitiesinfo
+*.cpcm
+*.cpcm_corr
+*.smd
+*.smd.grd
+*.opt
+*.trj.xyz
+*.tmp
+*.tmp.*
+*.0
+*.loc
+*.bibtex
+*.hostnames
+*.bas[0-9]*

@@ -1,0 +1,5 @@
+species,role,b3lyp_electronic_hartree,b3lyp_gibbs_hartree,thermal_correction_hartree,dlpno_electronic_hartree,dlpno_corrected_gibbs_hartree,relative_b3lyp_kcal_mol,relative_dlpno_corrected_kcal_mol,imaginary_frequencies_cm-1
+Ethene,reactant,-78.47659917000,-78.44684253000,0.02975664000,-78.43787410039,-78.40811746039,0.000,0.000,
+Furan,reactant,-229.73368394000,-229.68924431000,0.04443963000,-229.63133430354,-229.58689467354,0.000,0.000,
+Transition state,transition_state,-308.17864364000,-308.08357276000,0.09507088000,-308.03145903401,-307.93638815401,32.953,36.787,-533.38
+Cycloadduct,product,-308.22766891000,-308.12786088000,0.09980803000,-308.09163418961,-307.99182615961,5.162,1.999,

@@ -1,0 +1,36 @@
+{
+  "reaction": "Diels–Alder cycloaddition of furan and ethene",
+  "solvent": "THF (SMD/CPCM as specified in each ORCA input)",
+  "species": {
+    "ethene": {
+      "label": "Ethene",
+      "role": "reactant",
+      "b3lyp_input": "inputs/ethene_b3lyp.inp",
+      "dlpno_input": "inputs/ethene_dlpno.inp"
+    },
+    "furan": {
+      "label": "Furan",
+      "role": "reactant",
+      "b3lyp_input": "inputs/furan_b3lyp.inp",
+      "dlpno_input": "inputs/furan_dlpno.inp"
+    },
+    "transition_state": {
+      "label": "Transition state",
+      "role": "transition_state",
+      "b3lyp_input": "inputs/transition_state_b3lyp.inp",
+      "dlpno_input": "inputs/transition_state_dlpno.inp"
+    },
+    "product": {
+      "label": "Cycloadduct",
+      "role": "product",
+      "b3lyp_input": "inputs/product_b3lyp.inp",
+      "dlpno_input": "inputs/product_dlpno.inp"
+    }
+  },
+  "method": {
+    "geometry_and_thermochemistry": "B3LYP-D4/def2-SVP with def2/J, Opt/Freq, SMD(CPCM) THF",
+    "single_point": "DLPNO-CCSD(T)/cc-pVTZ with cc-pVTZ/C, TightSCF, SMD(CPCM) THF",
+    "thermal_correction": "B3LYP Gibbs free energy minus B3LYP electronic energy",
+    "high_level_free_energy": "DLPNO-CCSD(T) single-point energy plus the B3LYP thermal correction"
+  }
+}

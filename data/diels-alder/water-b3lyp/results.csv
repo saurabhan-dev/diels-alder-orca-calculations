@@ -1,0 +1,5 @@
+species,role,b3lyp_electronic_hartree,b3lyp_gibbs_hartree,thermal_correction_hartree,relative_b3lyp_kcal_mol,imaginary_frequencies_cm-1,termination
+Ethene,reactant,-78.47388472420,-78.44428043,0.02960429420,0.000,,normal
+Furan,reactant,-229.73360204468,-229.69026077,0.04334127468,0.000,,normal
+Transition state,transition_state,-308.17937087710,-308.08485090,0.09451997710,31.181,-543.42,normal
+Cycloadduct,product,-308.23305555153,-308.13343372,0.09962183152,0.695,,normal
